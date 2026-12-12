@@ -91,12 +91,12 @@ $ mission
 ---
 
 ### **Github stats:**
-![Streak](https://streak-stats.demolab.com?user=lazroProgrammer&theme=radical)
+![Streak](https://streak-stats.demolab.com?user=NightFall521&theme=radical)
 <!-- Temporarily disabled because of 502 errors 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lazroProgrammer&layout=compact&theme=radical&hide=jupyter%20notebook)
-![My GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=lazroProgrammer&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lazroProgrammer&layout=compact&theme=radical&hide=jupyter%20notebook&v=1)
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=lazroProgrammer&show_icons=true&theme=radical&v=1)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=NightFall521&layout=compact&theme=radical&hide=jupyter%20notebook)
+![My GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=NightFall521&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NightFall521&layout=compact&theme=radical&hide=jupyter%20notebook&v=1)
+![My GitHub stats](https://github-readme-stats.vercel.app/api?username=NightFall521&show_icons=true&theme=radical&v=1)
 -->
 ---
 ### 🚀 A Bit About Me
